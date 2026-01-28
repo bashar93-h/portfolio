@@ -1,0 +1,155 @@
+.projects {
+  background: linear-gradient(135deg, #e8f0fe 0%, #ffffff 100%);
+  transition: background 0.3s ease;
+}
+
+:global(.dark-mode) .projects {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+}
+
+.title {
+  text-align: center;
+  margin-bottom: var(--spacing-lg);
+  color: var(--color-text);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-lg);
+}
+
+.card {
+  background-color: white;
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  padding: 0;
+  transition: var(--transition);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  position: relative;
+}
+
+:global(.dark-mode) .card {
+  background-color: var(--color-bg-secondary);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(37, 99, 235, 0.15);
+  border-color: var(--project-color, var(--color-accent));
+}
+
+.colorBar {
+  height: 4px;
+  background: linear-gradient(90deg, var(--project-color, var(--color-accent)) 0%, var(--color-accent-hover) 100%);
+  margin-bottom: var(--spacing-md);
+}
+
+.cardTitle {
+  font-size: 1.5rem;
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-text);
+  padding: 0 var(--spacing-md);
+}
+
+.cardDescription {
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-md);
+  line-height: 1.6;
+  padding: 0 var(--spacing-md);
+}
+
+.technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-md);
+  padding: 0 var(--spacing-md);
+}
+
+.tech {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  color: var(--color-text);
+  padding: 0.375rem 0.875rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: 1px solid var(--color-border);
+  transition: var(--transition);
+}
+
+:global(.dark-mode) .tech {
+  background: var(--color-bg-secondary);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.card:hover .tech {
+  border-color: var(--project-color, var(--color-accent));
+  background: white;
+}
+
+:global(.dark-mode) .card:hover .tech {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.links {
+  display: flex;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
+  background-color: var(--color-bg-secondary);
+  border-top: 1px solid var(--color-border);
+}
+
+.demoLink,
+.githubLink {
+  flex: 1;
+  display: inline-block;
+  padding: 0.625rem 1rem;
+  text-align: center;
+  font-weight: 600;
+  font-size: 0.875rem;
+  border-radius: 6px;
+  transition: var(--transition);
+  text-decoration: none;
+}
+
+.demoLink {
+  background-color: var(--color-accent);
+  color: white;
+}
+
+.demoLink:hover {
+  background-color: var(--color-accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+  color: white;
+}
+
+.githubLink {
+  background-color: white;
+  color: var(--color-text);
+  border: 2px solid var(--color-border);
+}
+
+:global(.dark-mode) .githubLink {
+  background-color: var(--color-bg-secondary);
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.githubLink:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

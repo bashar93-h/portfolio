@@ -1,0 +1,120 @@
+.contact {
+  background: linear-gradient(135deg, #ffffff 0%, #e8f0fe 100%);
+  text-align: center;
+  transition: background 0.3s ease;
+  padding: var(--spacing-xl) 0;
+}
+
+:global(.dark-mode) .contact {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+}
+
+.title {
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-text);
+  font-size: 2.5rem;
+}
+
+.description {
+  max-width: 600px;
+  margin: 0 auto var(--spacing-lg);
+  font-size: 1.125rem;
+  color: var(--color-text-secondary);
+}
+
+.linksGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.linkCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 140px;
+  height: 140px;
+  background-color: white;
+  border-radius: 16px;
+  border: 1px solid var(--color-border);
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+}
+
+:global(.dark-mode) .linkCard {
+  background-color: var(--color-bg-secondary);
+  border-color: var(--color-border);
+}
+
+.iconWrapper {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+  transition: all 0.3s ease;
+  background-color: var(--color-bg);
+  color: var(--color-text-secondary);
+}
+
+:global(.dark-mode) .iconWrapper {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.linkText {
+  font-weight: 600;
+  color: var(--color-text);
+  font-size: 0.95rem;
+}
+
+/* Hover Effects */
+.linkCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.linkCard:hover .iconWrapper {
+  transform: scale(1.1);
+  color: white;
+}
+
+/* Brand Specific Colors on Hover */
+.email:hover { border-color: #ea4335; }
+.email:hover .iconWrapper { background-color: #ea4335; }
+
+.phone:hover { border-color: #34a853; }
+.phone:hover .iconWrapper { background-color: #34a853; }
+
+.github:hover { border-color: #333; }
+.github:hover .iconWrapper { background-color: #333; }
+
+.linkedin:hover { border-color: #0077b5; }
+.linkedin:hover .iconWrapper { background-color: #0077b5; }
+
+.twitter:hover { border-color: #000; }
+.twitter:hover .iconWrapper { background-color: #000; }
+
+:global(.dark-mode) .github:hover { border-color: #fff; }
+:global(.dark-mode) .github:hover .iconWrapper { background-color: #fff; color: black; }
+
+:global(.dark-mode) .twitter:hover { border-color: #fff; }
+:global(.dark-mode) .twitter:hover .iconWrapper { background-color: #fff; color: black; }
+
+
+@media (max-width: 640px) {
+  .linksGrid {
+    gap: 1rem;
+  }
+  
+  .linkCard {
+    width: 45%;
+    height: 120px;
+  }
+}

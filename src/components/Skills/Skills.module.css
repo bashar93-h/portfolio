@@ -1,0 +1,75 @@
+.skills {
+  background: linear-gradient(135deg, #f0f4ff 0%, #e8f0fe 100%);
+  transition: background 0.3s ease;
+}
+
+:global(.dark-mode) .skills {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+}
+
+.title {
+  text-align: center;
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-text);
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--color-text-secondary);
+  font-size: 1.125rem;
+  margin-bottom: var(--spacing-lg);
+}
+
+.skillsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: var(--spacing-md);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.skillButton {
+  background: white;
+  border: 2px solid var(--color-border);
+  border-radius: 8px;
+  padding: 1rem 1.5rem;
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--color-text);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  font-family: var(--font-primary);
+}
+
+:global(.dark-mode) .skillButton {
+  background: var(--color-bg-secondary);
+}
+
+.skillButton:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+  box-shadow: 0 8px 16px rgba(37, 99, 235, 0.2);
+  background: linear-gradient(135deg, white 0%, #f8f9fa 100%);
+}
+
+.skillButton:active {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .skillsGrid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: var(--spacing-sm);
+  }
+  
+  .subtitle {
+    font-size: 1rem;
+  }
+  
+  .skillButton {
+    padding: 0.875rem 1.25rem;
+    font-size: 0.9rem;
+  }
+}
