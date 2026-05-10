@@ -5,9 +5,9 @@ function Hero() {
     <section className={styles.hero}>
       <div className="container">
         <h1 className={styles.name}>Bashar Abdulaziz</h1>
-        <h2 className={styles.role}>Software Engineer | Frontend Developer</h2>
+        <h2 className={styles.role}>Software Engineer | Android & Web Developer</h2>
         <p className={styles.tagline}>
-          Crafting innovative software solutions with passion and precision
+          Building modern Android apps and responsive web applications
         </p>
         <div className={styles.cta}>
           <a href="#projects" className={styles.primaryBtn}>View My Work</a>

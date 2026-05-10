@@ -20,12 +20,32 @@
   margin-bottom: var(--spacing-lg);
 }
 
+.categories {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.category {
+  margin-bottom: var(--spacing-lg);
+}
+
+.category:last-child {
+  margin-bottom: 0;
+}
+
+.categoryLabel {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-sm);
+}
+
 .skillsGrid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
   gap: var(--spacing-md);
-  max-width: 900px;
-  margin: 0 auto;
 }
 
 .skillButton {
